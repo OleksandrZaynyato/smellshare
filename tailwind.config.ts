@@ -9,4 +9,10 @@ module.exports = {
         extend: {},
     },
     plugins: [],
+    safelist: [
+        'gap-4', 'gap-6',
+        'hover:bg-cyan-600',
+        'placeholder-cyan-700',
+        'bg-cyan-400', 'bg-cyan-500'
+    ]
 };

@@ -18,6 +18,7 @@ export const CardInput: React.FC<props> = ({label, placeholder, value}) => {
                 className="w-full px-4 py-2 rounded-lg bg-white/10 text-cyan-700 border border-cyan-400 opacity-40 focus:border-cyan-500 outline-none"
                 placeholder={placeholder}
                 value={value}
+                readOnly
                 onFocus={() =>
                     Swal.fire({
                         title: 'Error!',
